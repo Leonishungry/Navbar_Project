@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(248, 248, 248) !important;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.navbar{
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(8.5px);
+    padding: 20px !important;
+    margin: 10px 30px;
+    border-radius: 50px;
+}
